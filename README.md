@@ -92,11 +92,23 @@ Consulta resultados previos y estadísticas generales.
 ---
 
 ## 📸 Capturas de interfaz *(prototipo)*
+<table>
+  <tr>
+    <td align="center">
+      <img src="img/preview_image_1.png" width="1080" alt="Main Screen Filled Preview"/><br>
+      Main Screen
+    </td>
+    <td align="center">
+      <img src="img/preview_image_2.png" width="1080" alt="My Teams Filled Screen"/><br>
+      My Teams Screens
+    </td>
+    <td align="center">
+      <img src="img/preview_image_3.png" width="1080" alt="Detail team screen"/><br>
+      Detail Screen
+    </td>
+  </tr>
+</table>
 
--- Proximamente --
-
-
----
 
 ## 🎯 Público objetivo
 
